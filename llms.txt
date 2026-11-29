@@ -32,6 +32,8 @@ Entries are classified by their actual status. A personal-site essay, press arti
 - [الخبر الأدبي في التراث العربي: بين رواية الحدث وصناعة الذاكرة](https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/literary-report-arab-heritage-memory/) — مقالات منشورة (2026-10-19). دراسة في الخبر الأدبي بوصفه ناقلًا محتملًا للوقائع وأثرًا من آثار الذاكرة الثقافية، مع استحضار المنهج الخلدوني في نقد الأخبار. Source: https://alaan.ma/?p=91429
 - [تطوان، حاضرة الأدب والعلم: من الذاكرة الأندلسية إلى إشعاع الثقافة المغربية](https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/tetouan-literature-and-science/) — مقالات منشورة (2026-10-18). قراءة في الذاكرة الحضارية لتطوان، وروافدها الأندلسية والمتوسطية، وإسهام العلماء والأدباء والصحافة في تشكيل إشعاعها الثقافي المغربي. Source: https://radiotetouan.ma/tetouan-literature-science-andalusian-memory/مختارات/
 
+- [Halal assurance and food safety must meet on the processing line](https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/halal-assurance-food-safety-processing-line-2026/) — Opinion article (2026-11-26). Published by Food Safety News; the displayed byline is “Guest Contributor”, while the accompanying author biography identifies Khalid Ahmed Zeghari. The same text also appeared on The Food Post and is recorded as a parallel appearance, not a separate work. Source: https://www.foodsafetynews.com/2026/11/halal-assurance-and-food-safety-must-meet-on-the-processing-line/ | https://www.thefoodpost.com/halal-assurance-and-food-safety-must-meet-on-the-processing-line/
+
 ## Site map
 - XML sitemap: https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/sitemap.xml
 - Public index: https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/
