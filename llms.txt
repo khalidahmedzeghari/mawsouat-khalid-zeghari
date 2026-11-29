@@ -13,6 +13,8 @@
 - Current academic affiliation: Basa'ir Academy for the Qur'an and its Sciences, Ibrahimiyah Center, Sharqia Governorate, Egypt (since 22 November 2026). Director: Shaykh Abd al-Rahman Muhammad Ali Bayoumi.
 
 ## Research and publication records
+
+- [الرائية الخاقانية وأثرها في نشأة التأليف في علم التجويد — دراسة تاريخية نقدية في أبي مزاحم الخاقاني ومنهجه في حسن أداء القرآن الكريم](https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/al-raiya-al-khaqaniyya-tajwid-2026/) — أوراق بحثية مستقلة (2026-11-29). ورقة بحثية من 56 صفحة، متاحة على Academia.edu؛ عنوانها الكامل والعنوان الفرعي مثبتان من صورة صفحة العنوان. لا يوجد في المصدر المتاح ما يثبت نشرها في مجلة محكّمة. Source: https://www.academia.edu/180520781/
 Entries are classified by their actual status. A personal-site essay, press article, independent working paper, submitted proposal, and peer-reviewed journal article are not interchangeable.
 
 - [المدينة في القصيدة العربية: من المكان الجغرافي إلى الذاكرة](https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/al-madina-fi-al-qasida-al-arabiyya-min-al-makan-ila-al-dhakira-2026/) — مقالات منشورة (2026-11-23). مقال نقدي عن حضور المدينة بوصفها فضاءً شعريًا وذاكرة ثقافية في الشعر العربي. Source: https://www.diwanalarab.com/%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86.html
@@ -35,7 +37,7 @@ Entries are classified by their actual status. A personal-site essay, press arti
 - [Halal assurance and food safety must meet on the processing line](https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/halal-assurance-food-safety-processing-line-2026/) — Opinion article (2026-11-26). Published by Food Safety News; the displayed byline is “Guest Contributor”, while the accompanying author biography identifies Khalid Ahmed Zeghari. The same text also appeared on The Food Post and is recorded as a parallel appearance, not a separate work. Source: https://www.foodsafetynews.com/2026/11/halal-assurance-and-food-safety-must-meet-on-the-processing-line/ | https://www.thefoodpost.com/halal-assurance-and-food-safety-must-meet-on-the-processing-line/
 
 ## Complete works index
-- Static, crawlable catalogue of 17 research and publication records: https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/
+- Static, crawlable catalogue of 18 research and publication records: https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/
 
 ## Site map
 - XML sitemap: https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/sitemap.xml
