@@ -34,6 +34,9 @@ Entries are classified by their actual status. A personal-site essay, press arti
 
 - [Halal assurance and food safety must meet on the processing line](https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/halal-assurance-food-safety-processing-line-2026/) — Opinion article (2026-11-26). Published by Food Safety News; the displayed byline is “Guest Contributor”, while the accompanying author biography identifies Khalid Ahmed Zeghari. The same text also appeared on The Food Post and is recorded as a parallel appearance, not a separate work. Source: https://www.foodsafetynews.com/2026/11/halal-assurance-and-food-safety-must-meet-on-the-processing-line/ | https://www.thefoodpost.com/halal-assurance-and-food-safety-must-meet-on-the-processing-line/
 
+## Complete works index
+- Static, crawlable catalogue of 17 research and publication records: https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/works/
+
 ## Site map
 - XML sitemap: https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/sitemap.xml
 - Public index: https://khalidahmedzeghari.github.io/mawsouat-khalid-zeghari/
